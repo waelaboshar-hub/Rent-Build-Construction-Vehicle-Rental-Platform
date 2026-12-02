@@ -11,7 +11,7 @@ Designed around a **3-Tier Client-Server (N-Tier) Architecture** to separate pre
 * **Application / Business Logic Tier (Server):** Java Spring Boot (Authentication service, search & filter engine, booking conflict validation, messaging service)
 * **Data Access Tier (Database):** MySQL (Relational storage for user profiles, vehicle catalogs, and booking transactions)
 
-![3-Tier Architecture](images/architecture.png)
+![3-Tier Architecture](architecture.png)
 
 ## Key Functional & Non-Functional Highlights
 * **Double-Booking Prevention:** Atomic availability verification across overlapping date intervals before payment processing and booking confirmation.
@@ -20,13 +20,13 @@ Designed around a **3-Tier Client-Server (N-Tier) Architecture** to separate pre
 
 ## UML System Models
 * **Use Case Diagram:** Interactions across Renter, Owner, and System Administrator roles.
-  ![Use Case Diagram](images/use-case.png)
+  ![Use Case Diagram](use-case.png)
 * **System Sequence Diagram:** End-to-end booking and payment gateway verification flow.
-  ![Sequence Diagram](images/sequence.png)
+  ![Sequence Diagram](sequence.png)
 * **Class Diagram:** Object-oriented domain schema (`User`, `Vehicle`, `Booking`, `Communicate`, `UserRole`).
-  ![Class Diagram](images/class.png)
+  ![Class Diagram](class.png)
 * **Activity Diagram:** Step-by-step renter search, availability check, cost calculation, and checkout workflow.
-  ![Activity Diagram](images/activity.png)
+  ![Activity Diagram](activity.png)
 
 ## Repository Structure
 ```text
